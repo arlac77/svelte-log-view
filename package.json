@@ -39,7 +39,7 @@
     "preview": "vite preview"
   },
   "devDependencies": {
-    "@playwright/test": "^1.66.0",
+    "@playwright/test": "^1.66.1",
     "@semantic-release/commit-analyzer": "^14.0.0",
     "@semantic-release/exec": "^8.0.1",
     "@semantic-release/github": "^13.0.2",
@@ -48,7 +48,7 @@
     "documentation": "^14.0.3",
     "mf-styling": "^3.3.35",
     "npm-pkgbuild": "^22.3.23",
-    "playwright": "^1.66.0",
+    "playwright": "^1.66.1",
     "reader-line-iterator": "^1.2.3",
     "semantic-release": "^26.0.3",
     "svelte": "^5.62.0",
